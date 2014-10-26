@@ -31,3 +31,6 @@ selected blocks using the mouse ``LEFT BUTTON``.
 
 Press ``a`` or ``View > Auto Organize`` to auto organize all blocks **connected
 to the root**.
+
+Notice that, this feature respect the vertical order of the blocks (because to 
+priority of the nodes in the tree).
