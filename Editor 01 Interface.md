@@ -17,7 +17,7 @@ The main components of the interface are:
 
 **Important**: you may be used to see BTs in a vertical tree diagram, where the
 priority goes from left to right. Here, the BTs are shown in a horizontal 
-diagram, where the priority foes from top to bottom.
+diagram, where the priority goes from top to bottom.
 
 
 ## Controlling the Camera
