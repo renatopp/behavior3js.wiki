@@ -80,3 +80,83 @@
             ...
         }
     }
+
+
+### Example Tree
+
+This example was exported from editor.
+
+    {
+        "title": "A Behavior Tree",
+        "description": "",
+        "root": "2b1c6eda-f0a6-4021-81a1-f1555612d57f",
+        "display": {
+            "camera_x": 514.5,
+            "camera_y": 479,
+            "camera_z": 1,
+            "x": 0,
+            "y": 0
+        },
+        "properties": {},
+        "nodes": {
+            "f0254efb-9861-4e0d-822f-b5ca96457dbf": {
+                "id": "f0254efb-9861-4e0d-822f-b5ca96457dbf",
+                "name": "Limiter",
+                "title": "Limiter",
+                "description": "",
+                "display": {
+                    "x": 416,
+                    "y": -32
+                },
+                "parameters": {
+                    "maxLoop": 5
+                },
+                "properties": {},
+                "child": "8ad1967e-ea55-49b9-993e-4d65ce3ee459"
+            },
+            "93edb2f3-47df-4559-99aa-1492bc032ae9": {
+                "id": "93edb2f3-47df-4559-99aa-1492bc032ae9",
+                "name": "Wait",
+                "title": "Wait",
+                "description": "",
+                "display": {
+                    "x": 416,
+                    "y": 32
+                },
+                "parameters": {
+                    "milliseconds": 1000
+                },
+                "properties": {}
+            },
+            "2b1c6eda-f0a6-4021-81a1-f1555612d57f": {
+                "id": "2b1c6eda-f0a6-4021-81a1-f1555612d57f",
+                "name": "MemSequence",
+                "title": "MemSequence",
+                "description": "",
+                "display": {
+                    "x": 208,
+                    "y": 0
+                },
+                "parameters": {},
+                "properties": {},
+                "children": [
+                    "f0254efb-9861-4e0d-822f-b5ca96457dbf",
+                    "93edb2f3-47df-4559-99aa-1492bc032ae9"
+                ]
+            },
+            "8ad1967e-ea55-49b9-993e-4d65ce3ee459": {
+                "id": "8ad1967e-ea55-49b9-993e-4d65ce3ee459",
+                "name": "Custom Node",
+                "title": "Custom Node",
+                "description": "",
+                "display": {
+                    "x": 624,
+                    "y": -32
+                },
+                "parameters": {},
+                "properties": {
+                    "Some": "Property"
+                }
+            }
+        }
+    }
