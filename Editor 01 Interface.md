@@ -2,7 +2,7 @@
 
 ![interface](assets/editor_interface.png)
 
-The mains components of the interface are:
+The main components of the interface are:
 
 1. **Nodes panel**, where you see the nodes you can use in editor. Drag them to
    canvas to use.
@@ -15,8 +15,12 @@ The mains components of the interface are:
 4. **Canvas**, where the magic happen. The initial block in the editor is 
    called "root", and represent the tree.
 
-## Controlling the Camera
+**Important**: you may be used to see BTs in a vertical tree diagram, where the
+priority goes from left to right. Here, the BTs are shown in a horizontal 
+diagram, where the priority foes from top to bottom.
 
+
+## Controlling the Camera
 
 ### Moving
 
