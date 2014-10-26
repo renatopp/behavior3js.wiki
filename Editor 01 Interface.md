@@ -20,9 +20,9 @@ The mains components of the interface are:
 
 ### Moving
 
-**Move the camera** using the mouse `MIDDLE BUTTON`.
-
 ![interface](assets/editor_interface_moving.gif)
+
+**Move the camera** using the mouse `MIDDLE BUTTON`.
 
 ### Zooming
 
