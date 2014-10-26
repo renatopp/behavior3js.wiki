@@ -22,7 +22,8 @@ The mains components of the interface are:
 
 ![interface](assets/editor_interface_moving.gif)
 
-**Move the camera** using the mouse `MIDDLE BUTTON`.
+To **move the camera**, you must click and drag using the mouse 
+`MIDDLE BUTTON`.
 
 ### Zooming
 
