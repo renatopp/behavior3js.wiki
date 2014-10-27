@@ -91,12 +91,12 @@ This library include the following core structures...
 - Wait.
 
 
-[tutorial_1] http://guineashots.com/2014/07/25/an-introduction-to-behavior-trees-part-1/
-[tutorial_2] http://guineashots.com/2014/08/10/an-introduction-to-behavior-trees-part-2/
-[tutorial_3] http://guineashots.com/2014/08/15/an-introduction-to-behavior-trees-part-3/
-[tutorial_4] http://guineashots.com/2014/09/24/implementing-a-behavior-tree-part-1/) -
-[tutorial_5] http://guineashots.com/2014/10/25/implementing-a-behavior-tree-part-2/) -
-[tutorial_6] http://www.gamasutra.com/blogs/ChrisSimpson/20140717/221339/Behavior_trees_for_AI_How_they_work.php
-[tutorial_7] http://aigamedev.com/insider/tutorial/second-generation-bt/
-[tutorial_8] http://aigamedev.com/open/article/bt-overview/
-[marzinotto] http://www.csc.kth.se/~miccol/Michele_Colledanchise/Publications_files/2013_ICRA_mcko.pdf
+[tutorial_1]: http://guineashots.com/2014/07/25/an-introduction-to-behavior-trees-part-1/
+[tutorial_2]: http://guineashots.com/2014/08/10/an-introduction-to-behavior-trees-part-2/
+[tutorial_3]: http://guineashots.com/2014/08/15/an-introduction-to-behavior-trees-part-3/
+[tutorial_4]: http://guineashots.com/2014/09/24/implementing-a-behavior-tree-part-1/
+[tutorial_5]: http://guineashots.com/2014/10/25/implementing-a-behavior-tree-part-2/
+[tutorial_6]: http://www.gamasutra.com/blogs/ChrisSimpson/20140717/221339/Behavior_trees_for_AI_How_they_work.php
+[tutorial_7]: http://aigamedev.com/insider/tutorial/second-generation-bt/
+[tutorial_8]: http://aigamedev.com/open/article/bt-overview/
+[marzinotto]: http://www.csc.kth.se/~miccol/Michele_Colledanchise/Publications_files/2013_ICRA_mcko.pdf
