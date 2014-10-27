@@ -1,6 +1,15 @@
 Welcome to the Behavior3JS User Guide!
 
 
+**Core Guide**:
+
+-  [01. Introduction](Core 01 Introduction)
+-  [02. Downloading and Setting Up](Core 02 Downloading and Setting Up)
+-  [03. General Guidelines](Core 03 General Guidelines)
+-  [04. Creating Custom Nodes](Core 04 Creating Custom Nodes)
+-  [05. Creating and Using Trees](Core 05 Creating and Using Trees)
+
+
 **Editor Guide**:
 
 -  [01. Interface](Editor 01 Interface)
@@ -11,11 +20,6 @@ Welcome to the Behavior3JS User Guide!
 -  [06. Importing and Exporting using JSON](Editor 06 Importing and Exporting using JSON)
 
 
-**Core Guide**:
+**General**:
 
--  [01. Introduction](Core 01 Introduction)
--  [02. Downloading and Setting Up](Core 02 Downloading and Setting Up)
--  [03. Creating Trees Manually](Core 03 Creating Trees Manually)
--  [04. Creating Custom Nodes](Core 04 Creating Custom Nodes)
--  [05. Creating Trees From JSON](Core 05 Creating Trees From JSON)
--  [06. Using the Tree](Core 05 Using the Tree)
+- [Consult the JSON Specification](JSON)
