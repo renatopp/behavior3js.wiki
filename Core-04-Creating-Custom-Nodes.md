@@ -1,6 +1,6 @@
 ## Common Features
 
-Before creating your own nodes, please read the [General Guidelines](Core 02 General Guidelines)
+Before creating your own nodes, please read the [General Guidelines](Core 03 General Guidelines)
 
 ## Composite
 
